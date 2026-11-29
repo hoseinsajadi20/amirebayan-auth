@@ -1,0 +1,23 @@
+{
+  "name": "amirbayan/auth",
+  "description": "Central AmirCore authentication for Laravel applications.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "illuminate/auth": "^11.0 || ^12.0",
+    "illuminate/cache": "^11.0 || ^12.0",
+    "illuminate/http": "^11.0 || ^12.0",
+    "illuminate/support": "^11.0 || ^12.0"
+  },
+  "require-dev": {
+    "orchestra/testbench": "^9.0 || ^10.0",
+    "phpunit/phpunit": "^10.5 || ^11.0"
+  },
+  "autoload": { "psr-4": { "AmirBayan\\Auth\\": "src/" } },
+  "autoload-dev": { "psr-4": { "AmirBayan\\Auth\\Tests\\": "tests/" } },
+  "extra": { "laravel": { "providers": ["AmirBayan\\Auth\\AuthServiceProvider"] } },
+  "scripts": { "test": "phpunit" },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
